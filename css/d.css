@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background: #060707;
+}
+
+/* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION BARRA DE NAVEGACION DEL RESTURANTE (HEROE) ------------
+----------------------------------------------------------------------------------------------------*/
+
+.nav-header-restaurant {
+    width: 100%;
+    padding-bottom: 5%;
+}
+
+.nav-header-restaurant-a {
+    background-color: #e98a04;
+    font-family: konkhmer-sleokcher-JA;
+    box-sizing: border-box;
+    padding: 15px 35px;
+    font-size: 12px;
+    text-decoration: none;
+    color: white;
+    transition: .3s ease-in-out;
+}
+
+.nav-header-restaurant-links {
+    width: 95%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-header-restaurant-links-ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    list-style-type: none;
+    box-sizing: border-box;
+    padding-right: 30px;
+}
+
+.nav-header-restaurant-links-li {
+    text-decoration: none;
+}
+
+.nav-header-restaurant-links-a {
+    font-family: konkhmer-sleokcher-JA;
+    font-weight: normal;
+    color: white;
+    text-decoration: none;
+    text-align: left;
+    font-size: 12px;
+    transition: .3s ease-in-out;
+}
+
+.nav-header-restaurant-links-a:hover {
+    opacity: 0.7;
+}
+
+.nav-header-restaurant-a:hover {
+    background-color: #d67f04;
+}
+
+.nav-header-restaurant-links-column-3 {
+    display: none;
+}
+
+@font-face {
+    font-family: konkhmer-sleokcher-JA;
+    src: url(../fonts/KonkhmerSleokchher-Regular.ttf);
+}
+
+/* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION BANNER DEL RESTAURANTE (HEROE) ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+.banner-top-main {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.banner-top-main-sp {
+    display: none;
+}
+
+
+/* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION CATEGORIAS DEL RESTAURANTE ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+.section-categorias-restaurant {
+    width: calc(100% - 40px);
+    max-width: 1500px;
+    margin: auto;
+}
+
+.categorias-restaurant-h2 {
+    text-align: center;
+    color: white;
+    font-family: konkhmer-sleokcher-JA;
+    font-weight: normal;
+    font-size: 28px;
+    box-sizing: border-box;
+    padding-bottom: 10px;
+}
+
+.section-categorias-restaurant-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    margin-top: 5px;
+}
+
+.section-categorias-restaurant-links-column {
+    width: 25%;
+}
+
+.section-categorias-restaurant-links-imgs {
+    max-width: 100%;
+    object-fit: cover;
+    height: 100%;
+    display: block;
+    box-sizing: border-box;
+    padding: 0 10px;
+    margin-top: 5px;
+}
+
+
+.section-categorias-restaurant-links-p {
+    color: white;
+    text-align: center;
+    font-family: konkhmer-sleokcher-JA;
+    font-weight: normal;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.section-categorias-restaurant-links a {
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.section-categorias-restaurant-links a:hover {
+    opacity: 0.7;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION CATEGORIAS DEL RESTAURANTE ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+    .categorias-restaurant-h2 {
+        font-size: 24px;
+    }
+
+    .section-categorias-restaurant-links-p {
+        font-size: 16px;
+        margin-top: 8px;
+    }
+
+
+
+}
+
+@media screen and (max-width: 767px) {
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION BARRA DE NAVEGACION DEL RESTURANTE (HEROE) ------------
+----------------------------------------------------------------------------------------------------*/
+    .nav-header-restaurant {
+        padding-bottom: 10%;
+    }
+
+    .nav-header-restaurant-a {
+        padding: 15px 10px;
+        font-size: 11px;
+    }
+
+    .nav-header-restaurant-links-column-2 {
+        display: none;
+    }
+
+    .nav-header-restaurant-links-column-3 {
+        display: block;
+    }
+
+    .nav-header-restaurant-links-ul-sp {
+        box-sizing: border-box;
+        padding-right: 20px;
+        list-style-type: none;
+    }
+
+    .nav-header-restaurant-links-li-sp {
+        text-decoration: none;
+    }
+
+    .nav-header-restaurant-links-li-sp-a {
+        font-family: konkhmer-sleokcher-JA;
+        font-weight: normal;
+        color: white;
+        text-decoration: none;
+        font-size: 13px;
+        transition: .3s ease-in-out;
+    }
+
+    .nav-header-restaurant-links-li-sp-a:hover {
+        opacity: 0.7;
+    }
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION BANNER DEL RESTAURANTE (HEROE) ------------------------
+----------------------------------------------------------------------------------------------------*/
+    .banner-top-main {
+        display: none;
+    }
+
+    .banner-top-main-sp {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION CATEGORIAS DEL RESTAURANTE ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+    .categorias-restaurant-h2 {
+        margin-top: 10px;
+    }
+
+    .section-categorias-restaurant-links-column {
+        width: 90%;
+        margin: auto;
+    }
+
+    .section-categorias-restaurant-links-imgs {
+        padding: 0 3px;
+        margin-top: 20px;
+    }
+}
+
+@media screen and (max-width:480px) {
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION BARRA DE NAVEGACION DEL RESTURANTE (HEROE) ------------
+----------------------------------------------------------------------------------------------------*/
+    .nav-header-restaurant {
+        padding-bottom: 15%;
+    }
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION CATEGORIAS DEL RESTAURANTE ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+    .categorias-restaurant-h2 {
+        font-size: 22px;
+    }
+
+    .section-categorias-restaurant-links-column {
+        width: 95%;
+    }
+
+    .section-categorias-restaurant-links-imgs {
+        height: 300px;
+    }
+
+}
