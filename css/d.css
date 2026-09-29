@@ -8,6 +8,17 @@ body {
     background: #060707;
 }
 
+@font-face {
+    font-family: konkhmer-sleokcher-JA;
+    src: url(../fonts/KonkhmerSleokchher-Regular.ttf);
+}
+
+@font-face {
+    font-family: inter-JA;
+    src: url(../fonts/Inter-Italic-VariableFont_opsz\,wght.ttf);
+}
+
+
 /* -------------------------------------------------------------------------------------------------
 -----------------------------------  SECCION BARRA DE NAVEGACION DEL RESTURANTE (HEROE) ------------
 ----------------------------------------------------------------------------------------------------*/
@@ -15,6 +26,9 @@ body {
 .nav-header-restaurant {
     width: 100%;
     padding-bottom: 5%;
+    margin-bottom: 5%;
+    overflow: hidden;
+    position: relative;
 }
 
 .nav-header-restaurant-a {
@@ -75,9 +89,20 @@ body {
     display: none;
 }
 
-@font-face {
+.nav-header-restaurant-slogan {
+    color: white;
+    position: absolute;
     font-family: konkhmer-sleokcher-JA;
-    src: url(../fonts/KonkhmerSleokchher-Regular.ttf);
+    font-weight: 900;
+    line-height: 1.1;
+    font-size: 28px;
+    top: 45%;
+    left: 5%;
+    transform: translate(-5%, -45%);
+}
+
+.nav-header-restaurant-slogan-span {
+    color: #e98a04;
 }
 
 /* -------------------------------------------------------------------------------------------------
@@ -100,7 +125,13 @@ body {
 ----------------------------------------------------------------------------------------------------*/
 
 .section-categorias-restaurant {
-    width: calc(100% - 40px);
+    width: 100%;
+    box-sizing: border-box;
+    padding-bottom: 40px;
+}
+
+.section-categorias-restaurant-container {
+    width: 90%;
     max-width: 1500px;
     margin: auto;
 }
@@ -124,6 +155,8 @@ body {
 
 .section-categorias-restaurant-links-column {
     width: 25%;
+    padding: 0 10px;
+    box-sizing: border-box;
 }
 
 .section-categorias-restaurant-links-imgs {
@@ -131,9 +164,10 @@ body {
     object-fit: cover;
     height: 100%;
     display: block;
-    box-sizing: border-box;
-    padding: 0 10px;
     margin-top: 5px;
+    transition: 0.4s ease;
+    border-radius: 10px;
+    aspect-ratio: 16/9;
 }
 
 
@@ -149,12 +183,40 @@ body {
 .section-categorias-restaurant-links a {
     text-decoration: none;
     transition: 0.4s ease;
+    display: block;
 }
 
 .section-categorias-restaurant-links a:hover {
     opacity: 0.7;
 }
 
+.section-categorias-restaurant-links-imgs:hover {
+    transform: scale(1.01, 1.01);
+}
+
+
+/* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION MENU DEL DIA ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+.section-menu-del-dia {
+    width: 100%;
+    margin-top: 10%;
+}
+
+.section-menu-del-dia-container {
+    width: 90%;
+    margin: auto;
+}
+
+.section-menu-del-dia-container-h2 {
+    text-align: left;
+    color: white;
+    font-family: konkhmer-sleokcher-JA;
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.2;
+}
 
 @media screen and (max-width: 768px) {
 
@@ -171,6 +233,11 @@ body {
         margin-top: 8px;
     }
 
+    .nav-header-restaurant-slogan {
+        font-size: 22px;
+    }
+
+
 
 
 }
@@ -182,6 +249,7 @@ body {
 ----------------------------------------------------------------------------------------------------*/
     .nav-header-restaurant {
         padding-bottom: 10%;
+        margin-bottom: 10%;
     }
 
     .nav-header-restaurant-a {
@@ -220,6 +288,19 @@ body {
         opacity: 0.7;
     }
 
+    .nav-header-restaurant-slogan {
+        background: linear-gradient(170deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.05) 100%);
+        box-sizing: border-box;
+        padding: 5px 0;
+        font-size: 20px;
+        top: 95%;
+        left: 50%;
+        transform: translate(-50%, -96%);
+        width: 100%;
+        text-align: center;
+    }
+
+
     /* -------------------------------------------------------------------------------------------------
 -----------------------------------  SECCION BANNER DEL RESTAURANTE (HEROE) ------------------------
 ----------------------------------------------------------------------------------------------------*/
@@ -243,13 +324,22 @@ body {
     }
 
     .section-categorias-restaurant-links-column {
-        width: 90%;
+        width: 50%;
+        padding: 0 3px;
         margin: auto;
     }
 
     .section-categorias-restaurant-links-imgs {
-        padding: 0 3px;
         margin-top: 20px;
+        height: 400px;
+    }
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION MENU DEL DIA ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+    .section-menu-del-dia-container-h2 {
+        font-size: 20px;
     }
 }
 
@@ -260,6 +350,7 @@ body {
 ----------------------------------------------------------------------------------------------------*/
     .nav-header-restaurant {
         padding-bottom: 15%;
+        margin-bottom: 15%;
     }
 
     /* -------------------------------------------------------------------------------------------------
@@ -270,12 +361,8 @@ body {
         font-size: 22px;
     }
 
-    .section-categorias-restaurant-links-column {
-        width: 95%;
-    }
-
     .section-categorias-restaurant-links-imgs {
-        height: 300px;
+        height: 250px;
     }
 
 }
