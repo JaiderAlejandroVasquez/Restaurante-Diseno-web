@@ -162,7 +162,7 @@ body {
 .section-categorias-restaurant-links-imgs {
     max-width: 100%;
     object-fit: cover;
-    height: 100%;
+    height: 180px;
     display: block;
     margin-top: 5px;
     transition: 0.4s ease;
@@ -218,6 +218,19 @@ body {
     line-height: 1.2;
 }
 
+@media screen and (max-width: 1168px) {
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION CATEGORIAS DEL RESTAURANTE ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+    .nav-header-restaurant-slogan {
+        font-size: 22px;
+    }
+
+}
+
+
 @media screen and (max-width: 768px) {
 
     /* -------------------------------------------------------------------------------------------------
@@ -234,10 +247,8 @@ body {
     }
 
     .nav-header-restaurant-slogan {
-        font-size: 22px;
+        font-size: 20px;
     }
-
-
 
 
 }
@@ -292,7 +303,6 @@ body {
         background: linear-gradient(170deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.05) 100%);
         box-sizing: border-box;
         padding: 5px 0;
-        font-size: 20px;
         top: 95%;
         left: 50%;
         transform: translate(-50%, -96%);
@@ -331,7 +341,7 @@ body {
 
     .section-categorias-restaurant-links-imgs {
         margin-top: 20px;
-        height: 400px;
+        height: 350px;
     }
 
     /* -------------------------------------------------------------------------------------------------
