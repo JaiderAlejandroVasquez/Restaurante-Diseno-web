@@ -303,8 +303,8 @@ body {
         box-sizing: border-box;
         padding: 5px 0;
         top: 95%;
-        left: 50%;
-        transform: translate(-50%, -96%);
+        left: 0;
+        transform: translateY(-96%);
         width: 100%;
         text-align: center;
     }
