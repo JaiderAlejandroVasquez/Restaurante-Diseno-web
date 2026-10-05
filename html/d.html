@@ -43,12 +43,17 @@
 
             </div>
 
-            <div class="nav-header-restaurant-links-column-3">
+
+
+            <div id="open-nav-header-restaurant-collapse-navbar-sp" class="nav-header-restaurant-links-column-3">
 
                 <ul class="nav-header-restaurant-links-ul-sp">
 
                     <li class="nav-header-restaurant-links-li-sp">
-                        <a class="nav-header-restaurant-links-li-sp-a" href="#">MENÚ</a>
+
+                        <button type="button" class="nav-header-restaurant-links-li-sp-a"
+                            onclick="open_nav_header_restaurant_collapse()">MENÚ</button>
+
                     </li>
 
                 </ul>
@@ -57,11 +62,44 @@
 
         </div>
 
+
+
+        <div id="open-nav-header-restaurant-collapse-navbar-sp-main" class="nav-header-restaurant-collapse-navbar-sp">
+
+            <ul class="nav-header-restaurant-collapse-navbar-sp-ul">
+
+                <li>
+
+                    <a class="nav-header-restaurant-collapse-navbar-sp-li-a" href="#">ORDENAR AHORA</a>
+
+                </li>
+
+                <li>
+
+                    <a class="nav-header-restaurant-collapse-navbar-sp-li-a" href="#">CONTACTENOS</a>
+
+                </li>
+
+                <li>
+
+                    <a class="nav-header-restaurant-collapse-navbar-sp-li-a" href="#">NOSOTROS</a>
+
+                </li>
+
+            </ul>
+
+            <button class="nav-header-restaurant-collapse-navbar-sp-li-a-close" type="button"
+                onclick="nav_header_restaurant_collapse_navbar_sp_li_a_close_button()">&times;</button>
+
+        </div>
+
+
         <p class="nav-header-restaurant-slogan"><span class="nav-header-restaurant-slogan-span">LA RECETA QUE <br>
                 TENEMOS
                 DOMINADA...</span>
             <br> COMIDA PERFECTA, <br> SABOR PERFECTO
         </p>
+
 
         <img class="banner-top-main" src="../imagenes/header/Hamburguesa-top-main.jpg" alt="">
         <img class="banner-top-main-sp" src="../imagenes/header/Hamburguesa_movil.jpg" alt="">
@@ -132,5 +170,7 @@
 
 
 </body>
+
+<script src="../js/d.js"></script>
 
 </html>

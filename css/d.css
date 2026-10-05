@@ -110,6 +110,10 @@ body {
     color: #e98a04;
 }
 
+.nav-header-restaurant-collapse-navbar-sp {
+    display: none;
+}
+
 /* -------------------------------------------------------------------------------------------------
 -----------------------------------  SECCION BANNER DEL RESTAURANTE (HEROE) ------------------------
 ----------------------------------------------------------------------------------------------------*/
@@ -291,8 +295,11 @@ body {
         font-weight: normal;
         color: white;
         text-decoration: none;
-        font-size: 13px;
+        font-size: 15px;
         transition: .3s ease-in-out;
+        background-color: rgba(0, 0, 0, 0);
+        border: none;
+        cursor: pointer;
     }
 
     .nav-header-restaurant-links-li-sp-a:hover {
@@ -310,8 +317,67 @@ body {
     }
 
     .nav-header-restaurant-links {
-        width: 96%;
+        width: 100%;
     }
+
+    .nav-header-restaurant-collapse-navbar-sp {
+        background: #060707;
+        display: block;
+        position: fixed;
+        height: 100%;
+        z-index: 2;
+        width: 0;
+        right: 0;
+        overflow: hidden;
+        transition: 0.2s ease;
+    }
+
+    .nav-header-restaurant-collapse-navbar-sp-ul {
+        position: relative;
+        top: 15%;
+        transform: translateY(-15%);
+        list-style-type: none;
+    }
+
+    .nav-header-restaurant-collapse-navbar-sp-li-a {
+        font-family: konkhmer-sleokcher-JA;
+        text-decoration: none;
+        font-size: 13px;
+        display: block;
+        margin-top: 4%;
+        color: white;
+        box-sizing: border-box;
+        padding-left: 5%;
+        font-weight: normal;
+        transition: 0.3s ease;
+    }
+
+    .nav-header-restaurant-collapse-navbar-sp-li-a:hover {
+        opacity: 0.7;
+    }
+
+    .nav-header-restaurant-collapse-navbar-sp-li-a-close {
+        position: absolute;
+        top: 3%;
+        right: 5%;
+        transform: translate(-5%, -3%);
+        text-decoration: none;
+        background: rgba(0, 0, 0, 0);
+        box-sizing: border-box;
+        border: none;
+        padding: 0px 5px;
+        font-size: 36px;
+        color: white;
+        cursor: pointer;
+        font-weight: normal;
+        transition: 0.3s ease;
+    }
+
+    .nav-header-restaurant-collapse-navbar-sp-li-a-close:hover {
+        opacity: 0.7;
+    }
+
+
 
     .nav-header-restaurant-slogan,
     .nav-header-restaurant-links {
