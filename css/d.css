@@ -321,7 +321,7 @@ body {
     }
 
     .nav-header-restaurant-collapse-navbar-sp {
-        background: #060707;
+        background: linear-gradient(278deg, #060707 90%, #0607070e 100%);
         display: block;
         position: fixed;
         height: 100%;
