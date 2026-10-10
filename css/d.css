@@ -218,6 +218,7 @@ body {
 
 .section-menu-del-dia-container {
     width: 90%;
+    max-width: 1400px;
     margin: auto;
 }
 
@@ -228,6 +229,7 @@ body {
     font-size: 22px;
     font-weight: normal;
     line-height: 1.2;
+    padding-bottom: 3%;
 }
 
 .section-menu-del-dia-img {
@@ -237,10 +239,6 @@ body {
     border: 1px solid rgba(0, 0, 0, 0);
     box-sizing: border-box;
     transition: 0.3s ease;
-}
-
-.section-menu-del-dia-container-display-platos {
-    margin-top: 3%;
 }
 
 .section-menu-del-dia-container-display,
@@ -487,6 +485,7 @@ body {
 
     .section-menu-del-dia-container-h2 {
         font-size: 20px;
+        padding-bottom: 5%;
     }
 
     .section-menu-del-dia-container-display-column-view {
@@ -496,10 +495,6 @@ body {
     .section-menu-del-dia-container-display-column-description {
         width: 100%;
         padding: 10px 10px 0 10px;
-    }
-
-    .section-menu-del-dia-container-display-platos {
-        margin-top: 5%;
     }
 
     .section-menu-del-dia-container-display-middle {
@@ -542,8 +537,8 @@ body {
         font-size: 14px;
     }
 
-    .section-menu-del-dia-container-display-platos {
-        margin-top: 8%;
+    .section-menu-del-dia-container-h2 {
+        padding-bottom: 8%;
     }
 
     .section-menu-del-dia-container-display {
