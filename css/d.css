@@ -100,7 +100,7 @@ body {
     font-family: konkhmer-sleokcher-JA;
     font-weight: 900;
     line-height: 1.1;
-    font-size: 28px;
+    font-size: 30px;
     top: 45%;
     left: 5%;
     transform: translate(-5%, -45%);
@@ -136,7 +136,7 @@ body {
 .section-categorias-restaurant {
     width: 100%;
     box-sizing: border-box;
-    padding-bottom: 40px;
+    padding-bottom: 5%;
 }
 
 .section-categorias-restaurant-container {
@@ -152,7 +152,7 @@ body {
     font-weight: normal;
     font-size: 28px;
     box-sizing: border-box;
-    padding-bottom: 10px;
+    padding: 10px 0;
 }
 
 .section-categorias-restaurant-links {
@@ -193,14 +193,17 @@ body {
     text-decoration: none;
     transition: 0.4s ease;
     display: block;
+    box-sizing: border-box;
+    border-radius: 10px;
+    overflow: hidden;
 }
 
 .section-categorias-restaurant-links a:hover {
     opacity: 0.7;
 }
 
-.section-categorias-restaurant-links-imgs:hover {
-    transform: scale(1.01, 1.01);
+.section-categorias-restaurant-links a:hover .section-categorias-restaurant-links-imgs {
+    transform: scale(1.08, 1.06);
 }
 
 
@@ -210,7 +213,7 @@ body {
 
 .section-menu-del-dia {
     width: 100%;
-    margin-top: 10%;
+    margin-top: 5%;
 }
 
 .section-menu-del-dia-container {
@@ -227,6 +230,64 @@ body {
     line-height: 1.2;
 }
 
+.section-menu-del-dia-img {
+    max-width: 100%;
+    height: 100%;
+    display: block;
+    border: 1px solid rgba(0, 0, 0, 0);
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.section-menu-del-dia-container-display-platos {
+    margin-top: 3%;
+}
+
+.section-menu-del-dia-container-display,
+.section-menu-del-dia-container-display-middle {
+    border: 1px solid rgba(0, 0, 0, 0);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    text-decoration: none;
+    transition: 0.3s ease;
+    margin-top: 5%;
+}
+
+.section-menu-del-dia-container-display:hover,
+.section-menu-del-dia-container-display-middle:hover {
+    opacity: 0.7;
+    border: 1px solid white;
+}
+
+.section-menu-del-dia-container-display-column-view {
+    width: 45%;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.section-menu-del-dia-container-display-column-description {
+    width: 55%;
+    box-sizing: border-box;
+    padding-left: 5%;
+    line-height: 1.5;
+    color: white;
+}
+
+.section-menu-del-dia-container-display-column-description-p {
+    font-family: konkhmer-sleokcher-JA;
+    font-weight: normal;
+    font-size: 18px;
+}
+
+.section-menu-del-dia-container-display-column-description-span {
+    font-family: inter-JA;
+    font-weight: normal;
+    font-size: 15px;
+}
+
+
+
 @media screen and (max-width: 1168px) {
 
     /* -------------------------------------------------------------------------------------------------
@@ -234,7 +295,7 @@ body {
 ----------------------------------------------------------------------------------------------------*/
 
     .nav-header-restaurant-slogan {
-        font-size: 22px;
+        font-size: 22.5px;
     }
 
 }
@@ -256,7 +317,7 @@ body {
     }
 
     .nav-header-restaurant-slogan {
-        font-size: 20px;
+        font-size: 21.6px;
     }
 
 
@@ -347,13 +408,14 @@ body {
         margin-top: 4%;
         color: white;
         box-sizing: border-box;
-        padding-left: 5%;
+        padding: 10px 0 0 10px;
         font-weight: normal;
         transition: 0.3s ease;
     }
 
     .nav-header-restaurant-collapse-navbar-sp-li-a:hover {
         opacity: 0.7;
+        margin-left: 10px;
     }
 
     .nav-header-restaurant-collapse-navbar-sp-li-a-close {
@@ -408,10 +470,6 @@ body {
 -----------------------------------  SECCION CATEGORIAS DEL RESTAURANTE ------------------------
 ----------------------------------------------------------------------------------------------------*/
 
-    .categorias-restaurant-h2 {
-        margin-top: 10px;
-    }
-
     .section-categorias-restaurant-links-column {
         width: 50%;
         padding: 0 3px;
@@ -430,6 +488,24 @@ body {
     .section-menu-del-dia-container-h2 {
         font-size: 20px;
     }
+
+    .section-menu-del-dia-container-display-column-view {
+        width: 100%;
+    }
+
+    .section-menu-del-dia-container-display-column-description {
+        width: 100%;
+        padding: 10px 10px 0 10px;
+    }
+
+    .section-menu-del-dia-container-display-platos {
+        margin-top: 5%;
+    }
+
+    .section-menu-del-dia-container-display-middle {
+        flex-wrap: wrap-reverse;
+    }
+
 }
 
 @media screen and (max-width:480px) {
@@ -452,6 +528,26 @@ body {
 
     .section-categorias-restaurant-links-imgs {
         height: 250px;
+    }
+
+    /* -------------------------------------------------------------------------------------------------
+-----------------------------------  SECCION MENU DEL DIA ------------------------
+----------------------------------------------------------------------------------------------------*/
+
+    .section-menu-del-dia-container-display-column-description-p {
+        font-size: 16px;
+    }
+
+    .section-menu-del-dia-container-display-column-description-span {
+        font-size: 14px;
+    }
+
+    .section-menu-del-dia-container-display-platos {
+        margin-top: 8%;
+    }
+
+    .section-menu-del-dia-container-display {
+        margin-top: 10%;
     }
 
 }
