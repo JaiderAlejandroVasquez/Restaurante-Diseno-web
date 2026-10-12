@@ -229,21 +229,24 @@ body {
     font-size: 22px;
     font-weight: normal;
     line-height: 1.2;
-    padding-bottom: 3%;
+    padding-bottom: 1%;
 }
 
 .section-menu-del-dia-img {
     max-width: 100%;
     height: 100%;
     display: block;
-    border: 1px solid rgba(0, 0, 0, 0);
     box-sizing: border-box;
     transition: 0.3s ease;
+    aspect-ratio: 16/9;
 }
 
 .section-menu-del-dia-container-display,
 .section-menu-del-dia-container-display-middle {
     border: 1px solid rgba(0, 0, 0, 0);
+    box-shadow: 0px 10px 18px 1px rgba(0, 0, 0, 0.15);
+    background: black;
+    border-radius: 10px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -267,8 +270,7 @@ body {
 .section-menu-del-dia-container-display-column-description {
     width: 55%;
     box-sizing: border-box;
-    padding-left: 5%;
-    line-height: 1.5;
+    padding: 0 5%;
     color: white;
 }
 
@@ -282,6 +284,7 @@ body {
     font-family: inter-JA;
     font-weight: normal;
     font-size: 15px;
+    line-height: 1.2;
 }
 
 
@@ -380,7 +383,7 @@ body {
     }
 
     .nav-header-restaurant-collapse-navbar-sp {
-        background: linear-gradient(278deg, #060707 90%, #0607070e 100%);
+        background: #060707;
         display: block;
         position: fixed;
         height: 100%;
@@ -485,7 +488,7 @@ body {
 
     .section-menu-del-dia-container-h2 {
         font-size: 20px;
-        padding-bottom: 5%;
+        padding-bottom: 3%;
     }
 
     .section-menu-del-dia-container-display-column-view {
@@ -538,7 +541,7 @@ body {
     }
 
     .section-menu-del-dia-container-h2 {
-        padding-bottom: 8%;
+        padding-bottom: 5%;
     }
 
     .section-menu-del-dia-container-display {

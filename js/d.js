@@ -1,6 +1,6 @@
 function open_nav_header_restaurant_collapse() {
 
-    document.getElementById("open-nav-header-restaurant-collapse-navbar-sp-main").style.width = "65%"
+    document.getElementById("open-nav-header-restaurant-collapse-navbar-sp-main").style.width = "100%"
 
 }
 
