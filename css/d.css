@@ -710,6 +710,10 @@ body {
 -----------------------------------  SECCION PIE DE PÁGINA (FOOTER) ------------------------
 ----------------------------------------------------------------------------------------------------*/
 
+    .footer-section-page {
+        margin-top: 10%;
+    }
+
     .footer-section-page-social-media {
         justify-content: left;
     }
@@ -729,6 +733,7 @@ body {
     .footer-section-credits-img {
         height: 1.4em;
     }
+
 
 }
 
@@ -789,14 +794,12 @@ body {
 -----------------------------------  SECCION PIE DE PÁGINA (FOOTER) ------------------------
 ----------------------------------------------------------------------------------------------------*/
 
+    .footer-section-page {
+        margin-top: 15%;
+    }
 
     .footer-section-page-a {
-        font-family: konkhmer-sleokcher-JA;
-        font-weight: normal;
-        color: white;
         font-size: 12px;
-        text-decoration: none;
-        text-align: left;
     }
 
 }
