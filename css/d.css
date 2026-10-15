@@ -324,11 +324,6 @@ body {
     padding: 0 5%;
 }
 
-.section-sobre-nosotros-container-column-2 {
-    box-sizing: border-box;
-    padding: 5px 10px;
-}
-
 .section-sobre-nosotros-h2 {
     font-family: konkhmer-sleokcher-JA;
     font-weight: normal;
@@ -349,6 +344,8 @@ body {
     max-width: 100%;
     height: 100%;
     display: block;
+    object-fit: cover;
+    aspect-ratio: 16/9;
 }
 
 .section-sobre-nosotros-img-sp {
@@ -690,6 +687,11 @@ body {
     .section-sobre-nosotros-container-column-1 {
         box-sizing: border-box;
         padding: 10px;
+    }
+
+    .section-sobre-nosotros-container-column-2 {
+        box-sizing: border-box;
+        padding: 0 10px;
     }
 
     .section-sobre-nosotros-container-box {
