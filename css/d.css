@@ -334,10 +334,11 @@ body {
     color: white;
     font-size: 22px;
     width: 90%;
+    max-width: 1400px;
     margin: auto;
     line-height: 1.2;
     box-sizing: border-box;
-    padding: 10px 0;
+    padding: 5% 0;
 }
 
 .section-sobre-nosotros-p-text {
