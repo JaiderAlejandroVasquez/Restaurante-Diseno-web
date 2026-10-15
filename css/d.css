@@ -304,6 +304,8 @@ body {
     width: 90%;
     max-width: 1400px;
     margin: auto;
+    background: black;
+    box-shadow: 0px 10px 18px 1px rgba(0, 0, 0, 0.15);
 }
 
 .section-sobre-nosotros-container {
@@ -319,7 +321,7 @@ body {
 
 .section-sobre-nosotros-container-column-1 {
     box-sizing: border-box;
-    padding: 0 10px;
+    padding: 0 5%;
 }
 
 .section-sobre-nosotros-container-column-2 {
@@ -687,7 +689,7 @@ body {
 
     .section-sobre-nosotros-container-column-1 {
         box-sizing: border-box;
-        padding: 5px 10px;
+        padding: 10px;
     }
 
     .section-sobre-nosotros-container-box {
