@@ -615,10 +615,6 @@ body {
         width: 100%;
     }
 
-    .container-section-catalogo-display-restaurant-img {
-        height: 100%;
-    }
-
     .container-section-catalogo-display-restaurant-titulo-producto,
     .container-section-catalogo-display-restaurant-precio-producto,
     .section-menu-del-dia-container-display-column-description-button {
@@ -675,10 +671,6 @@ body {
 }
 
 @media screen and (max-width:480px) {
-
-    .container-section-catalogo-display-restaurant-img {
-        height: 160px;
-    }
 
     /* -------------------------------------------------------------------------------------------------
 -----------------------------------  SECCION PIE DE PÁGINA (FOOTER) ------------------------
