@@ -100,7 +100,7 @@ body {
     font-family: konkhmer-sleokcher-JA;
     font-weight: 900;
     line-height: 1.1;
-    font-size: 30px;
+    font-size: 35px;
     top: 45%;
     left: 5%;
     transform: translate(-5%, -45%);
@@ -112,6 +112,56 @@ body {
 
 .nav-header-restaurant-collapse-navbar-sp {
     display: none;
+}
+
+.nav-header-restaurant-mi-carrito {
+    background: #060707;
+    color: white;
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 0;
+    overflow: hidden;
+    font-family: inter-JA;
+    z-index: 3;
+    transition: 0.2s ease;
+}
+
+.nav-header-restaurant-mi-carrito-display-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    box-sizing: border-box;
+    padding: 15px;
+}
+
+
+.nav-header-restaurant-mi-carrito-close-button {
+    text-decoration: none;
+    background: rgba(0, 0, 0, 0);
+    box-sizing: border-box;
+    border: none;
+    padding: 0px 5px;
+    font-size: 36px;
+    color: white;
+    cursor: pointer;
+    font-weight: normal;
+    transition: 0.3s ease;
+}
+
+.nav-header-restaurant-mi-carrito-close-button:hover {
+    opacity: 0.7;
+}
+
+.nav-header-restaurant-links-a-button-carrito {
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
 }
 
 /* -------------------------------------------------------------------------------------------------
@@ -141,7 +191,7 @@ body {
 
 .section-categorias-restaurant-container {
     width: 90%;
-    max-width: 1500px;
+    max-width: 1400px;
     margin: auto;
 }
 
@@ -260,7 +310,6 @@ body {
 
 .section-menu-del-dia-container-display:hover,
 .section-menu-del-dia-container-display-middle:hover {
-    opacity: 0.7;
     border: 1px solid white;
 }
 
@@ -290,7 +339,27 @@ body {
     font-size: 15px;
     line-height: 1.2;
     text-align: left;
+    display: block;
+    margin-bottom: 4%;
 }
+
+.section-menu-del-dia-container-display-column-description-button {
+    box-sizing: border-box;
+    background: #e98a04;
+    border: none;
+    padding: 10px 25px;
+    font-size: 13px;
+    font-family: konkhmer-sleokcher-JA;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.section-menu-del-dia-container-display-column-description-button:hover {
+    background-color: #cc7d10;
+}
+
 
 /* -------------------------------------------------------------------------------------------------
 -----------------------------------  SECCION SOBRE NOSOTROS ------------------------
@@ -447,6 +516,119 @@ body {
     height: 1.4em;
 }
 
+/*------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------- ESTILOS JS ------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------*/
+
+.nav-header-restaurant-mi-carrito-body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    height: 85%;
+    box-sizing: border-box;
+    padding: 15px;
+    overflow: auto;
+}
+
+.nav-header-restaurant-mi-carrito-column,
+.nav-header-restaurant-mi-carrito-column-buttons {
+    width: 100%;
+    height: auto;
+}
+
+.nav-header-restaurant-mi-carrito-column-buttons {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    border-top: 1px solid #535353;
+}
+
+.section-menu-del-dia-container-display-column-description-button-js {
+    box-sizing: border-box;
+    background: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 13px;
+    font-family: konkhmer-sleokcher-JA;
+    color: black;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: .3s ease;
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    transition: .3s ease;
+    border: 1px solid rgba(0, 0, 0, 0);
+}
+
+.section-menu-del-dia-container-display-column-description-button-vaciar-js {
+    box-sizing: border-box;
+    background: #000000;
+    border: none;
+    padding: 10px 25px;
+    font-size: 13px;
+    font-family: konkhmer-sleokcher-JA;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: .3s ease;
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+    transition: .3s ease;
+    border: 1px solid rgba(0, 0, 0, 0);
+}
+
+.section-menu-del-dia-container-display-column-buttons-js {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+}
+
+.pedido-lista-carrito {
+    list-style-type: none;
+    width: 100%;
+    margin-bottom: 5%;
+}
+
+.pedido-total-carrito {
+    box-sizing: border-box;
+    padding-bottom: 2%;
+}
+
+.nav-header-restaurant-mi-carrito-item-subtotal {
+    box-sizing: border-box;
+    padding-top: 10px;
+}
+
+.data-accion-agregar-quitar-producto {
+    background: black;
+    border: 1px solid white;
+    color: white;
+    width: 38px;
+    min-height: 38px;
+    box-sizing: border-box;
+    cursor: pointer;
+    border-radius: 25%;
+    margin-top: 2%;
+    transition: .3s ease;
+}
+
+.data-accion-agregar-quitar-producto:hover {
+    opacity: 0.7;
+}
+
+.section-menu-del-dia-container-display-column-description-button-vaciar-js:hover {
+    border: 1px solid white;
+}
+
+.section-menu-del-dia-container-display-column-description-button-js:hover {
+    border: 1px solid black;
+}
+
+
 
 @media screen and (max-width: 1168px) {
 
@@ -455,7 +637,7 @@ body {
 ----------------------------------------------------------------------------------------------------*/
 
     .nav-header-restaurant-slogan {
-        font-size: 22.5px;
+        font-size: 24px;
     }
 
     /* -------------------------------------------------------------------------------------------------
@@ -556,6 +738,7 @@ body {
         height: 100%;
         z-index: 2;
         width: 0;
+        top: 0;
         right: 0;
         overflow: hidden;
         transition: 0.2s ease;
@@ -628,6 +811,9 @@ body {
         padding-left: 20px;
     }
 
+    .nav-header-restaurant-mi-carrito {
+        width: 100%;
+    }
 
     /* -------------------------------------------------------------------------------------------------
 -----------------------------------  SECCION BANNER DEL RESTAURANTE (HEROE) ------------------------
@@ -676,11 +862,16 @@ body {
 
     .section-menu-del-dia-container-display-column-description {
         width: 100%;
-        padding: 10px 10px 0 10px;
+        padding: 10px;
     }
 
     .section-menu-del-dia-container-display-middle {
         flex-wrap: wrap-reverse;
+    }
+
+    .section-menu-del-dia-container-display-column-description-button {
+        width: 100%;
+        font-size: 12.5px;
     }
 
     /* -------------------------------------------------------------------------------------------------

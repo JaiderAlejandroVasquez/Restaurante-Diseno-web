@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jaider Alejandro">
+    <meta name="description"
+        content="JART es una pagina donde podras encontrar increibles platillos gourmet, te lo llevamos hasta la puerta de tu casa">
+    <title>JART | Catálogo</title>
+    <link rel="stylesheet" href="../css/catalogo.css">
+    <link rel="shortcut icon" href="../imagenes/header/logo/JART-ICON.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header class="nav-header-restaurant-catalogo">
+
+        <nav class="nav-header-restaurant-links">
+
+            <div class="nav-header-restaurant-links-column-1">
+
+                <a class="nav-header-restaurant-a" href="../html/d.html"><img class="nav-header-restaurant-a-logo"
+                        src="../imagenes/header/logo/JART.png" alt="logo"></a>
+
+            </div>
+
+
+            <div class="nav-header-restaurant-links-column-2">
+
+                <ul class="nav-header-restaurant-links-ul">
+
+                    <li class="nav-header-restaurant-links-li">
+                        <a class="nav-header-restaurant-links-a" href="../html/catalogo.html">ORDENAR AHORA</a>
+                    </li>
+
+                    <li class="nav-header-restaurant-links-li">
+                        <a class="nav-header-restaurant-links-a" href="#">CONTACTENOS</a>
+                    </li>
+
+                    <li class="nav-header-restaurant-links-li">
+                        <a class="nav-header-restaurant-links-a" href="#">NOSOTROS</a>
+                    </li>
+
+                    <li class="nav-header-restaurant-links-li">
+                        <button type="button" onclick="mi_carrito()"
+                            class="nav-header-restaurant-links-a  nav-header-restaurant-links-a-button-carrito">MI
+                            PEDIDO</button>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <div id="open-nav-header-restaurant-collapse-navbar-sp" class="nav-header-restaurant-links-column-3">
+
+                <ul class="nav-header-restaurant-links-ul-sp">
+
+                    <li class="nav-header-restaurant-links-li-sp">
+
+                        <button type="button" class="nav-header-restaurant-links-li-sp-a"
+                            onclick="open_nav_header_restaurant_collapse()">MENÚ</button>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+        </nav>
+
+        <div id="open-nav-header-restaurant-collapse-navbar-sp-main" class="nav-header-restaurant-collapse-navbar-sp">
+
+            <ul class="nav-header-restaurant-collapse-navbar-sp-ul">
+
+                <li>
+
+                    <a class="nav-header-restaurant-collapse-navbar-sp-li-a" href="../html/catalogo.html">ORDENAR
+                        AHORA</a>
+
+                </li>
+
+                <li>
+
+                    <a class="nav-header-restaurant-collapse-navbar-sp-li-a" href="#">CONTACTENOS</a>
+
+                </li>
+
+                <li>
+
+                    <a class="nav-header-restaurant-collapse-navbar-sp-li-a" href="#">NOSOTROS</a>
+
+                </li>
+
+                <li>
+                    <button type="button" onclick="mi_carrito_sp()"
+                        class="nav-header-restaurant-collapse-navbar-sp-li-a  nav-header-restaurant-links-a-button-carrito">MI
+                        PEDIDO</button>
+                </li>
+
+            </ul>
+
+
+            <button class="nav-header-restaurant-collapse-navbar-sp-li-a-close" type="button"
+                onclick="nav_header_restaurant_collapse_navbar_sp_li_a_close_button()">&times;</button>
+
+
+            <img class="nav-header-restaurant-collapse-navbar-sp-li-a-logo" src="../imagenes/header/logo/JART.png"
+                alt="logo">
+
+
+        </div>
+
+        <div id="nav-header-restaurant-mi-carrito-container" class="nav-header-restaurant-mi-carrito">
+
+            <div class="nav-header-restaurant-mi-carrito-display-top">
+                <h2>Mi Pedido</h2>
+                <button class="nav-header-restaurant-mi-carrito-close-button" onclick="cerrar_carrito()"
+                    type="button">&times;</button>
+            </div>
+
+        </div>
+
+
+    </header>
+
+    <section class="section-catalogo-restaurant-container">
+
+        <h2 class="section-catalogo-restaurant-h2">CATÁLOGO</h2>
+
+        <div class="section-restaurant-buttons-catalogo">
+
+            <button type="button" class="section-restaurant-buttons-catalogo-button-click-product"
+                data-filtro="Todos">Todos</button>
+            <button type="button" class="section-restaurant-buttons-catalogo-button-click-product"
+                data-filtro="Almuerzos">Almuerzos</button>
+            <button type="button" class="section-restaurant-buttons-catalogo-button-click-product"
+                data-filtro="Postres">Postres</button>
+            <button type="button" class="section-restaurant-buttons-catalogo-button-click-product"
+                data-filtro="Bebidas">Bebidas</button>
+            <button type="button" class="section-restaurant-buttons-catalogo-button-click-product"
+                data-filtro="Comida-Rapida">Comida Rápida</button>
+
+        </div>
+
+        <div class="container-section-catalogo-display-restaurant">
+
+            <div data-categoria="Almuerzos" class="container-section-catalogo-display-restaurant-column">
+
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="1" data-nombre="Almuerzo gourmet
+                                con arroz, carne de res, carne de cerdo y ensalada" data-precio="36000"
+                        data-detalle="arroz, carne de res, carne de cerdo y ensalada">
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/almuerzo-ensalada-carne.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Almuerzo gourmet
+                                con arroz, carne de res, carne de cerdo y ensalada</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 36.000 </span>
+
+                            <br>
+
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+                    </article>
+                </a>
+
+
+            </div>
+
+            <div data-categoria="Almuerzos" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+
+                    <article data-id="2" data-nombre="Almuerzo gourmet
+                                tailandes" data-precio="36000" data-detalle="Almuerzo gourmet
+                                tailandes">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/almuerzo-gourmet-tailandes.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Almuerzo gourmet
+                                tailandes</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 36.000 </span>
+
+                            <br>
+
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+
+                        </p>
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Almuerzos" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="3" data-nombre="Almuerzo gourmet
+                                vegano" data-precio="36000" data-detalle="este almuerzo solo incluye ensalada">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/almuerzo--gorumet-vegetariano.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Almuerzo gourmet
+                                vegano</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 36.000 </span>
+
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+
+                        </p>
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Almuerzos" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="4" data-nombre="Almuerzo gourmet
+                                con arroz, cerdo y vegetales" data-precio="36000"
+                        data-detalle=" arroz, cerdo y vegetales">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/almuerzo-con-cerdo-y-vegetales.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Almuerzo gourmet
+                                con arroz, cerdo y vegetales</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 36.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Almuerzos" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="5" data-nombre="Almuerzo gourmet
+                                Arroz, carne y ensalada" data-precio="36000" data-detalle="Arroz, carne y ensalada">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/arroz-con-carne-y-vegetales.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Almuerzo gourmet
+                                Arroz, carne y ensalada</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 36.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Postres" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="6" data-nombre="Postre de
+                                chocolate" data-precio="30000" data-detalle="Postre personal de
+                                chocolate">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/Postres/postre-de-chocolate.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Postre de
+                                chocolate</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 30.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Postres" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="6" data-nombre="Pastel de
+                                chocolate con fresas" data-precio="30000"
+                        data-detalle="Postre personal de chocolate con fresas">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/Postres/pastel-de-chocolate.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Pastel de
+                                chocolate con fresas</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 30.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Bebidas" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="7" data-nombre="Coctel de jugo
+                                de naranja" data-precio="15000" data-detalle="Coctel de sabor naranja">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/bebidas/coctel-de-naranja.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Coctel de jugo
+                                de naranja</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 15.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Bebidas" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="8" data-nombre="Coctel de frutos
+                                rojos" data-precio="15000" data-detalle="Coctel de sabor furtos rojos">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/bebidas/coctel-frutos-rojos.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Coctel de frutos
+                                rojos</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 15.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Comida-Rapida" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="9" data-nombre="Hamburguesas
+                                para dos personas" data-precio="32000" data-detalle="Hamburguesas para dos personas">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/comida-rapida/hamburguesas.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Hamburguesas
+                                para dos personas</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 32.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Comida-Rapida" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="10" data-nombre="Pollo krispy,
+                                muslos de pollo" data-precio="28000" data-detalle="Pollo krispy,
+                                muslos de pollo">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/comida-rapida/pollo-frito.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Pollo krispy,
+                                muslos de pollo</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 28.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Postres" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="11" data-nombre="Flan con frutos
+                                rojos" data-precio="30000" data-detalle="Flan con frutos
+                                rojos">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/Postres/postre-flan-con-frutos-rojos.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Flan con frutos
+                                rojos</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 30.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Postres" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="12" data-nombre="Gelato" data-precio="32000" data-detalle="Postre Gelato">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/Postres/gelato.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Gelato</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 32.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Postres" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="13" data-nombre="Copa de helado" data-precio="18000"
+                        data-detalle="Copa de helado">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/Postres/copa-helado-cafe.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Copa de
+                                helado</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 18.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+
+            <div data-categoria="Bebidas" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="14" data-nombre="Coctel de limonada" data-precio="15000"
+                        data-detalle="Coctel de limonada">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/bebidas/coctel-limonada.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Coctel de
+                                limonada</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 15.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+
+            <div data-categoria="Comida-Rapida" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="15" data-nombre="Nuggets" data-precio="24000" data-detalle="nuggets
+                                 de pollo">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/comida-rapida/nuggets.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Nuggets</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 24.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Comida-Rapida" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="16" data-nombre="Perro
+                                caliente" data-precio="20000" data-detalle="Perro
+                                caliente, especial de la casa">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/comida-rapida/hot-dog.jpeg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Perro
+                                caliente, especial de la casa</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 20.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Bebidas" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="17" data-nombre="Cerveza" data-precio="18000" data-detalle="Cerveza personal">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/bebidas/cerveza.jpeg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Cerveza</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 18.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Postres" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="18" data-nombre="Pancakes con
+                                frutos rojos" data-precio="19000" data-detalle="Pancakes con
+                                frutos rojos">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/Postres/pancakes.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Pancakes con
+                                frutos rojos</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 19.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Postres" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="19" data-nombre="Pie de mora" data-precio="33000" data-detalle="Pie de mora">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/Postres/pie-de-mora.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Pie de
+                                mora</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 33.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Bebidas" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="23" data-nombre="Jugo de sandia" data-precio="10000"
+                        data-detalle="Jugo de sandia">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/bebidas/jugo-de-sandia.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Jugo de
+                                sandia</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 10.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Bebidas" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="24" data-nombre="Jugo de mora" data-precio="12000" data-detalle="Jugo de mora">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/bebidas/jugo-de-mora.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Jugo de
+                                mora en leche</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 12.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Bebidas" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="25" data-nombre="Jugo de fresa" data-precio="12000" data-detalle="Jugo de fresa">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/bebidas/jugo-de-fresa.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Jugo de
+                                fresa</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 12.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Comida-Rapida" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="25" data-nombre="Empandas" data-precio="12000" data-detalle="Empandas">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/comida-rapida/empanadas.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">5 Unidades de
+                                empanadas</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 12.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Comida-Rapida" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="26" data-nombre="Sandwich" data-precio="20000" data-detalle="Sandwich">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/comida-rapida/sandwich.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Sandwich</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 20.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Comida-Rapida" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="27" data-nombre="Pizza" data-precio="40000" data-detalle="Pizza">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/catalogo/comida-rapida/pizza-familiar.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Pizza</span>
+                            <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 40.000 </span>
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+                        </p>
+
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Almuerzos" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="20" data-nombre="Almuerzo gourmet
+                                personal" data-precio="33000"
+                        data-detalle="incluye arroz, 3 huevos cocinados, snacks de pollo, vegetales salsas y limonada">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/almuerzo-brazilero-personal.jpg">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Almuerzo gourmet
+                                personal</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 33.000 </span>
+
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+
+                        </p>
+
+                    </article>
+                </a>
+
+            </div>
+
+            <div data-categoria="Almuerzos" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="21" data-nombre="Almuerzo gourmet
+                                brasileño" data-precio="31000"
+                        data-detalle="almuerzo familiar con 6 bolws, incluye arroz, arroz en soya, frijol, salsas, porcion de carne, snacks de pollo y vegetales">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/almuerzo-brazilero.jpg" alt="almuerzo-brazilero">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Almuerzo gourmet
+                                brasileño</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 31.000 </span>
+
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+
+                        </p>
+
+                    </article>
+                </a>
+
+            </div>
+
+
+            <div data-categoria="Comida-Rapida" class="container-section-catalogo-display-restaurant-column">
+
+                <a class="container-section-catalogo-display-restaurant-a" href="#">
+                    <article data-id="22" data-nombre="Pollo frito" data-precio="30000"
+                        data-detalle="1 pollo frito acompañado de papas francesas, nuggets y salsa especial de la casa">
+
+                        <img class="container-section-catalogo-display-restaurant-img"
+                            src="../imagenes/platos_del_dia/pollo.png" alt="pollo">
+
+                        <p class="container-section-catalogo-display-restaurant-texto-producto">
+
+                            <span class="container-section-catalogo-display-restaurant-titulo-producto">Pollo
+                                frito</span> <br>
+                            <span class="container-section-catalogo-display-restaurant-precio-producto">$ 30.000 </span>
+
+                            <br>
+                            <button type="button" data-accion="agregar"
+                                class="section-menu-del-dia-container-display-column-description-button">Agregar al
+                                carrito</button>
+
+                        </p>
+
+                    </article>
+                </a>
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+    </section>
+
+    <footer class="footer-section-page">
+
+
+        <ul>
+
+            <li class="footer-section-page-li">
+                <a class="footer-section-page-a" href="#">Sobre Nosotros</a>
+            </li>
+
+            <li class="footer-section-page-li">
+                <a class="footer-section-page-a" href="#">Terminos y Condiciones</a>
+            </li>
+
+            <li class="footer-section-page-li">
+                <a class="footer-section-page-a" href="#">Contactanos</a>
+            </li>
+
+        </ul>
+
+        <div class="footer-section-page-social-media">
+
+            <a title="instagram" class="footer-section-page-social-media-links" href="#"><img
+                    class="footer-section-page-social-media-links-img"
+                    src="../imagenes/social_media/icons_social_media/instagram.png" alt="instagram"></a>
+
+            <a title="facebook" class="footer-section-page-social-media-links" href="#"><img
+                    class="footer-section-page-social-media-links-img"
+                    src="../imagenes/social_media/icons_social_media/facebook.png" alt="facebook"></a>
+
+            <a title="tik tok" class="footer-section-page-social-media-links" href="#"><img
+                    class="footer-section-page-social-media-links-img"
+                    src="../imagenes/social_media/icons_social_media/tiktok.png" alt="instagram"></a>
+
+        </div>
+
+
+        <div class="footer-section-credits-autor">
+
+            <p class="footer-section-credits-autor-p">&copy; Jaider vasquez</p>
+
+
+            <img class="footer-section-credits-img" src="../imagenes/header/logo/JART.png" alt="logo">
+
+        </div>
+
+    </footer>
+
+</body>
+
+<script src="../js/d.js"></script>
+
+</html>

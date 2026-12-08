@@ -5,19 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Jaider Alejandro">
-    <title>Document</title>
+    <meta name="description"
+        content="JART es una pagina donde podras encontrar increibles platillos gourmet, te lo llevamos hasta la puerta de tu casa">
+    <title>JART</title>
     <link rel="stylesheet" href="../css/d.css">
+    <link rel="shortcut icon" href="../imagenes/header/logo/JART-ICON.png" type="image/x-icon">
 </head>
 
 <body>
 
     <header class="nav-header-restaurant">
 
-        <div class="nav-header-restaurant-links">
+        <nav class="nav-header-restaurant-links">
 
             <div class="nav-header-restaurant-links-column-1">
 
-                <a class="nav-header-restaurant-a" href="#" target="_blank"><img class="nav-header-restaurant-a-logo"
+                <a class="nav-header-restaurant-a" href="#"><img class="nav-header-restaurant-a-logo"
                         src="../imagenes/header/logo/JART.png" alt="logo"></a>
 
             </div>
@@ -28,7 +31,7 @@
                 <ul class="nav-header-restaurant-links-ul">
 
                     <li class="nav-header-restaurant-links-li">
-                        <a class="nav-header-restaurant-links-a" href="#">ORDENAR AHORA</a>
+                        <a class="nav-header-restaurant-links-a" href="../html/catalogo.html">ORDENAR AHORA</a>
                     </li>
 
                     <li class="nav-header-restaurant-links-li">
@@ -37,6 +40,12 @@
 
                     <li class="nav-header-restaurant-links-li">
                         <a class="nav-header-restaurant-links-a" href="#">NOSOTROS</a>
+                    </li>
+
+                    <li class="nav-header-restaurant-links-li">
+                        <button type="button" onclick="mi_carrito()"
+                            class="nav-header-restaurant-links-a  nav-header-restaurant-links-a-button-carrito">MI
+                            PEDIDO</button>
                     </li>
 
                 </ul>
@@ -60,7 +69,7 @@
 
             </div>
 
-        </div>
+        </nav>
 
 
 
@@ -78,7 +87,8 @@
 
                 <li>
 
-                    <a class="nav-header-restaurant-collapse-navbar-sp-li-a" href="#">ORDENAR AHORA</a>
+                    <a class="nav-header-restaurant-collapse-navbar-sp-li-a" href="../html/catalogo.html">ORDENAR
+                        AHORA</a>
 
                 </li>
 
@@ -94,6 +104,13 @@
 
                 </li>
 
+
+                <li>
+                    <button type="button" onclick="mi_carrito_sp()"
+                        class="nav-header-restaurant-collapse-navbar-sp-li-a  nav-header-restaurant-links-a-button-carrito">MI
+                        PEDIDO</button>
+                </li>
+
             </ul>
 
 
@@ -104,6 +121,17 @@
             <img class="nav-header-restaurant-collapse-navbar-sp-li-a-logo" src="../imagenes/header/logo/JART.png"
                 alt="logo">
 
+
+        </div>
+
+
+        <div id="nav-header-restaurant-mi-carrito-container" class="nav-header-restaurant-mi-carrito">
+
+            <div class="nav-header-restaurant-mi-carrito-display-top">
+                <h2>Mi Pedido</h2>
+                <button class="nav-header-restaurant-mi-carrito-close-button" onclick="cerrar_carrito()"
+                    type="button">&times;</button>
+            </div>
 
         </div>
 
@@ -125,8 +153,9 @@
             <div class="section-categorias-restaurant-links">
 
                 <div class="section-categorias-restaurant-links-column">
-                    <a href="#" target="_blank"><img class="section-categorias-restaurant-links-imgs"
-                            src="../imagenes/categorias/almuerzos.jpg" alt="Almuerzos">
+                    <a href="../html/catalogo.html?categoria=Almuerzos"><img
+                            class="section-categorias-restaurant-links-imgs" src="../imagenes/categorias/almuerzos.jpg"
+                            alt="Almuerzos">
                         <p class="section-categorias-restaurant-links-p">ALMUERZOS</p>
                     </a>
 
@@ -134,8 +163,9 @@
 
 
                 <div class="section-categorias-restaurant-links-column">
-                    <a href="#" target="_blank"> <img class="section-categorias-restaurant-links-imgs"
-                            src="../imagenes/categorias/postres.jpg" alt="Postres">
+                    <a href="../html/catalogo.html?categoria=Postres"> <img
+                            class="section-categorias-restaurant-links-imgs" src="../imagenes/categorias/postres.jpg"
+                            alt="Postres">
                         <p class="section-categorias-restaurant-links-p">POSTRES</p>
                     </a>
 
@@ -143,7 +173,8 @@
 
 
                 <div class="section-categorias-restaurant-links-column">
-                    <a href="#" target="_blank"> <img class="section-categorias-restaurant-links-imgs"
+                    <a href="../html/catalogo.html?categoria=Comida-Rapida"> <img
+                            class="section-categorias-restaurant-links-imgs"
                             src="../imagenes/categorias/hamburguesa.png" alt="Comida rápida">
                         <p class="section-categorias-restaurant-links-p">COMIDA RÁPIDA</p>
                     </a>
@@ -152,8 +183,9 @@
 
 
                 <div class="section-categorias-restaurant-links-column">
-                    <a href="#" target="_blank"> <img class="section-categorias-restaurant-links-imgs"
-                            src="../imagenes/categorias/bebidas.png" alt="Bebidas">
+                    <a href="../html/catalogo.html?categoria=Bebidas"> <img
+                            class="section-categorias-restaurant-links-imgs" src="../imagenes/categorias/bebidas.png"
+                            alt="Bebidas">
                         <p class="section-categorias-restaurant-links-p">BEBIDAS</p>
                     </a>
 
@@ -176,77 +208,109 @@
 
             <div class="section-menu-del-dia-container-display-platos">
 
-                <a class="section-menu-del-dia-container-display" href="#">
+                <article data-id="20" data-nombre="PLATILLO GOURMET
+                                PERSONAL" data-precio="33000" data-detalle="Almuerzo
+                                gourmet
+                                personal incluye, arroz, 3 huevos cocinados, snacks de pollo, vegetales, salsas y
+                                limonada">
+                    <a class="section-menu-del-dia-container-display" href="#">
 
 
-                    <div class="section-menu-del-dia-container-display-column-view">
+                        <div class="section-menu-del-dia-container-display-column-view">
 
-                        <img class="section-menu-del-dia-img"
-                            src="../imagenes/platos_del_dia/almuerzo-brazilero-personal.jpg"
-                            alt="almuerzo-brazilero-personal">
+                            <img class="section-menu-del-dia-img"
+                                src="../imagenes/platos_del_dia/almuerzo-brazilero-personal.jpg"
+                                alt="almuerzo-brazilero-personal">
 
-                    </div>
+                        </div>
 
-                    <div class="section-menu-del-dia-container-display-column-description">
+                        <div class="section-menu-del-dia-container-display-column-description">
 
-                        <p class="section-menu-del-dia-container-display-column-description-p">PLATILLO GOURMET
-                            PERSONAL</p>
+                            <p class="section-menu-del-dia-container-display-column-description-p">PLATILLO GOURMET
+                                PERSONAL</p>
 
-                        <span class="section-menu-del-dia-container-display-column-description-span">Almuerzo gourmet
-                            personal incluye, arroz, 3 huevos cocinados, snacks de pollo, vegetales, salsas y limonada
-                        </span>
+                            <span class="section-menu-del-dia-container-display-column-description-span">Almuerzo
+                                gourmet
+                                personal incluye, arroz, 3 huevos cocinados, snacks de pollo, vegetales, salsas y
+                                limonada
+                            </span>
 
-                    </div>
+                            <p class="section-menu-del-dia-container-display-column-description-p">$33.000</p>
 
+                            <button class="section-menu-del-dia-container-display-column-description-button"
+                                type="button" data-accion="agregar">Agregar al carrito</button>
 
-                </a>
-
-
-                <a class="section-menu-del-dia-container-display-middle" href="#">
-
-                    <div class="section-menu-del-dia-container-display-column-description">
-
-                        <p class="section-menu-del-dia-container-display-column-description-p">PLATILLO GOURMET
-                            BRASILEÑO</p>
-
-                        <span class="section-menu-del-dia-container-display-column-description-span">Almuerzo
-                            familiar de 6 bowls cada uno con un contenido diferente incluye, arroz, arroz en soya,
-                            frijol, salsas, porcion de carne, snacks de pollo y vegetales</span>
-
-                    </div>
+                        </div>
 
 
-                    <div class="section-menu-del-dia-container-display-column-view">
-
-                        <img class="section-menu-del-dia-img" src="../imagenes/platos_del_dia/almuerzo-brazilero.jpg"
-                            alt="almuerzo-brazilero">
-
-                    </div>
+                    </a>
+                </article>
 
 
-                </a>
+                <article data-id="21" data-nombre="PLATILLO GOURMET
+                                BRASILEÑO" data-precio="31000" data-detalle="Almuerzo
+                                familiar de 6 bowls cada uno con un contenido diferente incluye, arroz, arroz en soya,
+                                frijol, salsas, porcion de carne, snacks de pollo y vegetales">
+                    <a class="section-menu-del-dia-container-display-middle" href="#">
+
+                        <div class="section-menu-del-dia-container-display-column-description">
+
+                            <p class="section-menu-del-dia-container-display-column-description-p">PLATILLO GOURMET
+                                BRASILEÑO</p>
+
+                            <span class="section-menu-del-dia-container-display-column-description-span">Almuerzo
+                                familiar de 6 bowls cada uno con un contenido diferente incluye, arroz, arroz en soya,
+                                frijol, salsas, porcion de carne, snacks de pollo y vegetales</span>
+
+                            <p class="section-menu-del-dia-container-display-column-description-p">$31.000</p>
+
+                            <button class="section-menu-del-dia-container-display-column-description-button"
+                                type="button" data-accion="agregar">Agregar al carrito</button>
+
+                        </div>
 
 
-                <a class="section-menu-del-dia-container-display" href="#">
+                        <div class="section-menu-del-dia-container-display-column-view">
+
+                            <img class="section-menu-del-dia-img"
+                                src="../imagenes/platos_del_dia/almuerzo-brazilero.jpg" alt="almuerzo-brazilero">
+
+                        </div>
 
 
-                    <div class="section-menu-del-dia-container-display-column-view">
-
-                        <img class="section-menu-del-dia-img" src="../imagenes/platos_del_dia/pollo.png" alt="pollo">
-
-                    </div>
-
-                    <div class="section-menu-del-dia-container-display-column-description">
-
-                        <p class="section-menu-del-dia-container-display-column-description-p">POLLO FRITO</p>
-
-                        <span class="section-menu-del-dia-container-display-column-description-span">1 Pollo frito
-                            acompañado de papa francesa nuggets y salsa especial de la casa </span>
-
-                    </div>
+                    </a>
+                </article>
 
 
-                </a>
+                <article data-id="22" data-nombre="POLLO FRITO" data-precio="30000" data-detalle="1 Pollo frito
+                                acompañado de papa francesa nuggets y salsa especial de la casa">
+                    <a class="section-menu-del-dia-container-display" href="#">
+
+
+                        <div class="section-menu-del-dia-container-display-column-view">
+
+                            <img class="section-menu-del-dia-img" src="../imagenes/platos_del_dia/pollo.png"
+                                alt="pollo">
+
+                        </div>
+
+                        <div class="section-menu-del-dia-container-display-column-description">
+
+                            <p class="section-menu-del-dia-container-display-column-description-p">POLLO FRITO</p>
+
+                            <span class="section-menu-del-dia-container-display-column-description-span">1 Pollo frito
+                                acompañado de papa francesa nuggets y salsa especial de la casa </span>
+
+                            <p class="section-menu-del-dia-container-display-column-description-p">$30.000</p>
+
+                            <button class="section-menu-del-dia-container-display-column-description-button"
+                                type="button" data-accion="agregar">Agregar al carrito</button>
+
+                        </div>
+
+
+                    </a>
+                </article>
 
 
             </div>
