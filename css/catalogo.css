@@ -231,7 +231,6 @@ body {
 .section-restaurant-buttons-catalogo {
     display: flex;
     justify-content: left;
-    flex-wrap: wrap;
     box-sizing: border-box;
     gap: 10px;
     padding: 0 0.5em;
@@ -247,7 +246,7 @@ body {
     min-height: 48px;
     font-size: 12px;
     border-radius: 6px;
-    transition: .4s ease;
+    transition: .3s ease;
     cursor: pointer;
 }
 
@@ -629,13 +628,14 @@ body {
 
 
     .section-restaurant-buttons-catalogo-button-click-product {
-        padding: 8px;
-        width: 31%;
+        padding: 8px 20px;
     }
 
 
     .section-restaurant-buttons-catalogo {
-        gap: 6px;
+        gap: 8px;
+        overflow-x: auto;
+        overflow-y: hidden;
     }
 
 
