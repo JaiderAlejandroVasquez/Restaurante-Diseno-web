@@ -4,7 +4,7 @@
 }
 
 body {
-    background: #060707;
+    background: #070909;
 }
 
 @font-face {
@@ -636,8 +636,8 @@ body {
         gap: 8px;
         overflow-x: auto;
         overflow-y: hidden;
+        scrollbar-width: none;
     }
-
 
     /* -------------------------------------------------------------------------------------------------
 -----------------------------------  SECCION PIE DE PÁGINA (FOOTER) ------------------------
